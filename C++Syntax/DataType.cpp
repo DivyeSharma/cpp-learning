@@ -22,8 +22,9 @@ int main(){
     // char myGrade = 'B';
     // cout << myGrade;
     
-    string greeting = "Hello";
-    cout << greeting;
+    //string greeting = "Hello";
+    // cout << greeting;
 
 
+   
 }
